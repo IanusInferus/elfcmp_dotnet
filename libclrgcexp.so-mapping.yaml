@@ -1,0 +1,10 @@
+format: 1
+mappings:
+- from:
+    library: libm.so.6
+    symbol: logf
+    version: GLIBC_2.27
+  to:
+    library: libm.so.6
+    symbol: logf
+    version: GLIBC_2.2.5
